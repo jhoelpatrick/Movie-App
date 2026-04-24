@@ -29,7 +29,11 @@ function MovieCard({ movie }) {
       </div>
       <div className="movie-info">
         <h3>{movie.title}</h3>
-        <p>{movie.release_date?.split("-")[0]}</p>
+        <p>
+          {movie.release_date?.split("-")[0]} -{" "}
+          {movie.release_date?.split("-")[1]} -{" "}
+          {movie.release_date?.split("-")[2]}
+        </p>
       </div>
     </div>
   );
